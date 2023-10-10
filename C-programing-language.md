@@ -65,7 +65,8 @@
 	-union:-same as structure but diffrent is, it will hold only one data at same time. 
 	-enum:-enumerated data type.
 
-# Floating repersentation:-floating point co-processor (IEEE754)
+# Floating representation:
+       -floating point co-processor (IEEE754)
 	float---sign(1) + exp(8 bit)  + significant(23 bit)
 	double--  1     +    11       +     52
 	1.*e+-y
@@ -73,12 +74,12 @@
 
 # input/output buit-in function
 
-1>  getchar()--------------putchar()-------------------\n will not flash it will still available in to input buffer register.
-2>  gets()-----------------puts()----------------------Convert '\n' to '\0' 
-3>  scanf()----------------printf()---------------------same as getchar and putchar.
-note:-getchar and scanf both have same type of data entry process.
-Note:-printf will return number of character(Bytes) written on output console..ret=printf("%d",123);....ret=3.
-Note:-scanf will return number of 
+       1>  getchar()--------------putchar()-------------------\n will not flash it will still available in to input buffer register.
+       2>  gets()-----------------puts()----------------------Convert '\n' to '\0' 
+       3>  scanf()----------------printf()---------------------same as getchar and putchar.
+      Note:-getchar and scanf both have same type of data entry process.
+      Note:-printf will return number of character(Bytes) written on output console..ret=printf("%d",123);....ret=3.
+      Note:-scanf will return number of 
 
 # Question-*********************************************************************************************************************************
 
@@ -110,30 +111,30 @@ Ans:-sprintf(...) writes data to the character array whereas printf(...) writes 
        return(0);
 }
 
-//**********************************************************************************************************************************************
-//Notes----------------------------operator-----------------------------------------
-->>>Operator:-operator are symbol which is meaningfull to compiler and it's operate on operant to give usefull result.
-Base on no of operand
+# Operators
+       Operator are symbol which is meaningful to compiler and it's operate on operant to give useful result.
+       Base on no of operand
 	1>unary (&,*,++, --)
 	2>Binary (=,+,-)
-	3>ternory (? :)
+	3>ternary (? :)
 
-//Notes------------------------------------------------------------------------------------------------------------------
-Relational--  <, >, <=, >=, ==, !=   -----Single condition check---return type True/False..
 
-Logical----&&->AND6, ||->OR, !->NOT  -----for multiple condition---Return type True/Flase.
+        Relational--  <, >, <=, >=, ==, !=   -----Single condition check---return type True/False..
 
-Bitwise----&, |, ^, <<, >>, ~  -----------Return Type is value but data is not modify.
+        Logical----&&->AND6, ||->OR, !->NOT  -----for multiple condition---Return type True/Flase.
 
-Note:---Bitwise operator can't use with real data type.
-//Question...****************************************************************************************************************************
-//Q> Which bit wise operator is suitable for turning off a particular bit in a number? 
+        Bitwise----&, |, ^, <<, >>, ~  -----------Return Type is value but data is not modify.
+
+        Note:---Bitwise operator can't use with real data type.
+
+# Question..
+  **Q> Which bit wise operator is suitable for turning off a particular bit in a number? **
 	The bitwise AND operator,
 	ex:-(data &=~(1<<bit))
-//Q> Which bit wise operator is suitable for putting on a particular bit in a number? 
+ ** Q> Which bit wise operator is suitable for putting on a particular bit in a number? **
 	The bitwise OR operator. 
 	ex:-data|=(1<<bit)
-//***********************************************************************************************************************************
+
 //Notes---------------------------------
 >>2's(x)=-(x)
 >>1's(x)=2's(x)-1
@@ -177,35 +178,35 @@ compliment bit--data^=(1<<bit)
 tpye conversion----->char->int->(sign->unsign)->float->double
 
 
-//Notes-------------------------------------------------------------------------------------------------------------------------------------
-//-------------------------------------------Storage Class:---------------------------------------------------------------------------------
->>it is keyword which tells compiler about variable.like memory, life and scope
-1>auto:-
+# Storage Class:
+    it is keyword which tells compiler about variable.like memory, life and scope
+    1>auto:-
 	Life:- come to life when function call
 	memory:- stack
 	Scope:- Within the function,where it is define.
 	initial value:-garbage
-2>register:-
+    2>register:-
 	Life:- come to life when function call
 	memory:- register(it is compiler choise.either it will go to stack or register)
 	Scope:- Within the function,where it is define.
 	initial value:-garbage
-3>extern:-
+    3>extern:-
 	Life:- start with process and end with process
 	memory:- data section 
 	Scope:- within the program and out side the program(module) 
 	initial value:-zero
-4>static:-
+    4>static:-
 	Life:- start with process and end with process
 	memory:- data section 
 	Scope:- within the program if it is declared as global and out side the program(module) 
 	initial value:-zero
-Note:-we can use static and extern for function also...
+
+       ** Note:-**we can use static and extern for function also...
 	if you want to  protect your function form outside module or program then use static keyword....
 	or else you want to share function to outside then use extern..
-Note:-All global declaration are external declaration.
+       ** Note:-**All global declaration are external declaration.
 
-Note:- Uninitialized data will go in to BSS
+      ** Note:- **Uninitialized data will go in to BSS
 ---------------------------------
 Some example
 ------------
