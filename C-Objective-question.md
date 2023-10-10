@@ -1,5 +1,6 @@
 					          C Objective Questions
 					----------------------------------------
+# Prerequisite 
 ------>Please read C1_Basic_c_doc.h before sloving c objective questions.it will refreshe your C concept.please check below link 
 for getting doc.
 
@@ -16,9 +17,8 @@ It is assumed that,
 The program output may depend on the information based on this assumptions (for
 example sizeof(int) == 4 may be assumed).
 
-----------------------------------------------------------------------------------------------------------------
-Predict the output or error(s) for the following:
-----------------------------------------------------------------------------------------------------------------
+# Predict the output or error(s) for the following:
+
 1. void main()
 {
 	int a=5;
@@ -92,7 +92,8 @@ When static storage class is given, it is initialized once. The change in the
 value of a static variable is retained even between the function calls. Main is also treated like
 any other ordinary function, which can be called recursively.
 ---------------------------------------
-5. main()
+5.
+ main()
 {
 	int c[ ]={2.8,3.4,4,6.7,5};
 	int j,*p=c,*q=c;
