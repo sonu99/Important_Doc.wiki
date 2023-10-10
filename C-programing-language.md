@@ -1,8 +1,8 @@
 **Q What is C language?**
-	The C programming language is a standardized programming language developed in the early 1970s by Ken Thompson and Dennis Ritchie for 		use on the UNIX operating system. It has since spread to many other operating systems, and is one of the most widely used programming 		languages. C is prized for its efficiency, and is the most popular programming language for writing system software, though it is also 		used for writing applications. ... 
+The C programming language is a standardized programming language developed in the early 1970s by Ken Thompson and Dennis Ritchie for 		use on the UNIX operating system. It has since spread to many other operating systems, and is one of the most widely used programming 		languages. C is prized for its efficiency, and is the most popular programming language for writing system software, though it is also 		used for writing applications. ... 
 
 **Q How to reduce a final size of executable?**
-     Size of the final executable can be reduced using dynamic linking for libraries. 
+Size of the final executable can be reduced using dynamic linking for libraries. 
 
 
 # C is block structure language..
