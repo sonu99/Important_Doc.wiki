@@ -127,7 +127,7 @@ Ans:-sprintf(...) writes data to the character array whereas printf(...) writes 
 
         Note:---Bitwise operator can't use with real data type.
 
-# Question..
+# Questions
   **Q> Which bit wise operator is suitable for turning off a particular bit in a number? **
 	The bitwise AND operator,
 	ex:-(data &=~(1<<bit))
@@ -148,34 +148,34 @@ a+=b;
 Increment/decrement;
 a= ++a + ++a + ++a---undefine because value will vary with compiler.
 
-//Notes--------------------------------------------------------------------------------------------------------------------------
-Control statement:
---------un conditional
-return
-break
-continue
-goto
 
-Note:- you can use break only inside loop and switch case....it will send control to out of loop..  
-Note:- you can use continue only inside loop...it will bypass the other statment which is written after the continue...and execute the loop
+# Control statement:
+    ## Un conditional
+        return
+        break
+        continue
+        goto
+
+        Note:- you can use break only inside loop and switch case....it will send control to out of loop..  
+        Note:- you can use continue only inside loop...it will bypass the other statment which is written after the continue...and execute the loop
  
---------control statement
-if
-if---else
-switch----case
-Notes:-
-//--------Iterative/loop
-while
-for
-do----while
-//Bit Operation-------------
-//--------------------------
-Test Bit-- 	(data>>bit)&1
-Set Bit--- 	data|=(1<<bit)
-Clear Bit- 	(data &=~(1<<bit))
-compliment bit--data^=(1<<bit)
-//----------------------------------------------------
-tpye conversion----->char->int->(sign->unsign)->float->double
+    ##  Control statement
+     if
+     if---else
+     switch----case
+     Notes:-
+# Iterative/loop
+   while
+   for
+   do----while
+# Bit Operation
+--------------------------
+   Test Bit-- 	(data>>bit)&1
+   Set Bit--- 	data|=(1<<bit)
+   Clear Bit- 	(data &=~(1<<bit))
+   compliment bit--data^=(1<<bit)
+----------------------------------------------------
+   type conversion----->char->int->(sign->unsign)->float->double
 
 
 # Storage Class:
@@ -231,7 +231,7 @@ main()
 {}
 note:-in same scope we can't use more than one storage class
 
-Some Points
+# Some Points
 -----------
 1> Best use of static variable
     return static array from function means ..if u want to return multiple value from function.
@@ -239,10 +239,9 @@ Some Points
 3> const int *ptr--------------------------------   0      1
 4> int * const ptr (* const ptr <-->const * ptr)--  1      0
 5> const int *const ptr--------------------------   0      0
+# Questions
 
-//Question--***********************************************************************************************************************************
-
-//Q--What does static variable mean? 
+       Q--What does static variable mean? 
 	there are 3 main uses for the static.
 	1. If you declare within a function:
 	It retains the value between function calls
@@ -254,8 +253,8 @@ Some Points
 	By default we can use the global variables from outside files If it is static global..that variable is limited to with in the file 
 
 
-//Q--What are the different storage classes in C?
-Ans..C has three types of storage: automatic, static and allocated. 
+       Q--What are the different storage classes in C?
+       Ans..C has three types of storage: automatic, static and allocated. 
 
 	Variable having block scope and without static specifier have automatic storage duration. 
 
@@ -264,8 +263,8 @@ Ans..C has three types of storage: automatic, static and allocated.
 
 	Memory obtained from calls to malloc(), alloc() or realloc() belongs to allocated storage class.
 
-//Q..When should the register modifier be used? Does it really help? 
-Ans..The register modifier hints to the compiler that the variable will be heavily used and should be kept in the CPU’s registers, if possible, 
+       Q..When should the register modifier be used? Does it really help? 
+       Ans..The register modifier hints to the compiler that the variable will be heavily used and should be kept in the CPU’s registers, if possible, 
 	so that it can be accessed faster. 
 	There are several restrictions on the use of the register modifier. 
 	First, the variable must be of a type that can be held in the CPU’s register. This usually means a single value of a size less than or 	
@@ -279,7 +278,6 @@ Ans..The register modifier hints to the compiler that the variable will be heavi
 	So when should the register modifier be used? The answer is never, with most modern compilers. Early C compilers did not keep any 		variables in registers unless directed to do so, and the register modifier was a valuable addition to the language. C compiler design 		has advanced to the point, however, where the compiler will usually make better decisions than the programmer about which variables 		should be stored in registers. 
 	In fact, many compilers actually ignore the register modifier, which is perfectly legal, because it is only a hint and not a directive.
 
-//********************************************************************************************************************************************
 Notes:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::Function::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 Notes:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::link list::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 Notes:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::ARRAY+STRING+POINTER:::::::::::::::::::::::::::::::::::::::::::::
