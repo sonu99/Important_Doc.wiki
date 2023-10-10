@@ -3,7 +3,7 @@
 
 **Q Compilation..How to reduce a final size of executable? **
      Size of the final executable can be reduced using dynamic linking for libraries. 
-//****************************************************************************************************************************************
+
 
 # C is block structure language..
 	->Each statement should be part of function Block.
@@ -81,7 +81,7 @@
       Note:-printf will return number of character(Bytes) written on output console..ret=printf("%d",123);....ret=3.
       Note:-scanf will return number of 
 
-# Question-*********************************************************************************************************************************
+# Questions
 
 **Q>What is the output of printf("%d")?** 
 	1. When we write printf("%d",x); this means compiler will print the value of x. But as here, there is nothing after %d
