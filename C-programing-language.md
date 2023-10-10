@@ -1,14 +1,11 @@
-//Question--*****************************************************************************************************************************
-
-//Q..What is C language?
+**Q What is C language?**
 	The C programming language is a standardized programming language developed in the early 1970s by Ken Thompson and Dennis Ritchie for 		use on the UNIX operating system. It has since spread to many other operating systems, and is one of the most widely used programming 		languages. C is prized for its efficiency, and is the most popular programming language for writing system software, though it is also 		used for writing applications. ... 
 
-//Q..Compilation..How to reduce a final size of executable? 
+**Q Compilation..How to reduce a final size of executable? **
      Size of the final executable can be reduced using dynamic linking for libraries. 
 //****************************************************************************************************************************************
 
-//Notes-----------------------------------------------------------------------------------------------------------------------------------
-C is block structure language..
+# C is block structure language..
 	->Each statement should be part of function Block.
 		ex-
 			{
@@ -39,19 +36,19 @@ C is block structure language..
 
 
 
-2>Variable:- It is an identifier used for holding the data.
+## 2>Variable:- It is an identifier used for holding the data.
 	
 	syntex:-data_type var_name;
 	ex:	int roll;
 	note:-Size and range of variable depend on data type.
 	     -Scope, life and memory section depend on storage class.
 
-3>constant:- it is fixed value for compiler depending on data type memory will allocate and it will allocate in code section.
+# 3>constant:- it is fixed value for compiler depending on data type memory will allocate and it will allocate in code section.
 	
 		ex-string-"hello";
 		   char 'A';
 		 
-4>Data type--------Size of data type is processor dependent
+# 4>Data type--------Size of data type is processor dependent
 	-integer------int-----4byte------%d
 	-	     sort int---2byte----%hd
 	             unsigned int--4byte---%u
@@ -59,27 +56,30 @@ C is block structure language..
 	-Real------float--4byte---%f
 		   double-8byte---%lf
 		   long double-10/12byte...%llf
-5>User define data type:
+# 5>User define data type:
 	-Array:-It is UDT..which is collection of same type of data. 
 	-struct:-It is UDT..which is capable to store related field of same or diffrent data type.
 	-union:-same as structure but diffrent is, it will hold only one data at same time. 
 	-enum:-enumerated data type.
 
-6> Floating repersentation:-floating point co-processor (IEEE754)
+# 6> Floating repersentation:-floating point co-processor (IEEE754)
 	float---sign(1) + exp(8 bit)  + significant(23 bit)
 	double--  1     +    11       +     52
 	1.*e+-y
         for more detail---->vector notes
-//Notes--------------------------------------------------input/output-------------------------------------------------------
+
+# input/output buit-in function
+
 1>  getchar()--------------putchar()-------------------\n will not flash it will still available in to input buffer register.
 2>  gets()-----------------puts()----------------------Convert '\n' to '\0' 
 3>  scanf()----------------printf()---------------------same as getchar and putchar.
 note:-getchar and scanf both have same type of data entry process.
 Note:-printf will return number of character(Bytes) written on output console..ret=printf("%d",123);....ret=3.
 Note:-scanf will return number of 
-//Question-*********************************************************************************************************************************
 
-//Q>What is the output of printf("%d")? 
+# Question-*********************************************************************************************************************************
+
+**Q>What is the output of printf("%d")?** 
 	1. When we write printf("%d",x); this means compiler will print the value of x. But as here, there is nothing after %d
 	so compiler will show in output window garbage value. 
 
@@ -93,7 +93,7 @@ Note:-scanf will return number of
 
 	3. Some compilers check the format string and will generate an error without the proper number and type of arguments for things like 		printf(...) and scanf(...). 
 
-//Q>printf() Function- What is the difference between "printf(...)" and "sprintf(...)"? 
+**Q>printf() Function- What is the difference between "printf(...)" and "sprintf(...)"? **
 Ans:-sprintf(...) writes data to the character array whereas printf(...) writes data to the standard output device. 
    
    #include<math.h>
