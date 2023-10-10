@@ -13,9 +13,9 @@ or else use this http://cpp.sh/
 * The program output may depend on the information based on this assumptions (for
 * example sizeof(int) == 4 may be assumed).
 
-# Predict the output or error(s) for the following:
+# 1. Basic program on const
 
-1. void main()
+void main()
 {
 	int a=5;
 	int const * p=&a;
