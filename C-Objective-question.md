@@ -13,7 +13,7 @@ or else use this http://cpp.sh/
 * The program output may depend on the information based on this assumptions (for
 * example sizeof(int) == 4 may be assumed).
 
-# Basic program on const
+# Objective 
 
 void main()
 {
@@ -29,7 +29,9 @@ Explanation:
 p is a pointer to a "constant integer". But we tried to change the value of the
 "constant integer".
 
-2. main()
+# Objective 
+
+main()
 {
 	char s[ ]="man";
 	int i;
@@ -48,7 +50,9 @@ Generally array name is the base address for that array. Here s is the base addr
 1 index number/displacement from the base address. So, indirecting it with * is same as s[i]. i[s]
 may be surprising. But in the case of C it is same as s[i].
 ------------------------------------
-3. main()
+
+# Objective 
+main()
 {
 	float me = 1.1;
 	double you = 1.1;
