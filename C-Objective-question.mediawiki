@@ -15,19 +15,19 @@ or else use this http://cpp.sh/
 
 # Predict the output or error(s) for the following:
 
-`1. void main()`
-`{`
-	`int a=5;`
-	`int const * p=&a;`
-	`printf("%d",++(*p));`
-`}`
+1. void main()
+{
+	int a=5;
+	int const * p=&a;
+	printf("%d",++(*p));
+}
 
-`Answer:`
-`Compiler error: Cannot modify a constant value.`
+Answer:
+Compiler error: Cannot modify a constant value.
 
-`Explanation:`
-`p is a pointer to a "constant integer". But we tried to change the value of the`
-`"constant integer".`
+Explanation:
+p is a pointer to a "constant integer". But we tried to change the value of the
+"constant integer".
 
 2. main()
 {
