@@ -1,12 +1,10 @@
 # Prerequisite 
 * Please read C1_Basic_c_doc.h before sloving c objective questions.it will refreshe your C concept.please check below link 
 for getting doc.
-
 * https://github.com/sonu99/Important_Doc/blob/master/C1_Basic_c_doc.h
 * if you finding any problem then please run the code in your compiler or else use online compiler. I am sharing link below 
 for online compiler please click on the link--http://www.tutorialspoint.com/compile_c_online.php
 or else use this http://cpp.sh/
-
 * Note : All the programs are tested under GCC compilers.
 * It is assumed that,
     * Programs run under Linux environment,
