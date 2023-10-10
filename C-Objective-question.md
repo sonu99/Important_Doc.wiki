@@ -13,7 +13,7 @@ or else use this http://cpp.sh/
 * The program output may depend on the information based on this assumptions (for
 * example sizeof(int) == 4 may be assumed).
 
-# 1. Basic program on const
+# Basic program on const
 
 void main()
 {
