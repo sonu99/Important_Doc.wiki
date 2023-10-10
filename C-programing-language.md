@@ -36,7 +36,7 @@
 
 
 
-## Variable:- 
+# Variable:- 
         It is an identifier used for holding the data.
 	
 	syntex:-data_type var_name;
