@@ -1,0 +1,451 @@
+What is C language?
+
+The C programming language is a standardized programming language developed in the early 1970s by Ken Thompson and Dennis Ritchie for use on the UNIX operating system. It has since spread to many other operating systems, and is one of the most widely used programming languages. C is prized for its efficiency, and is the most popular programming language for writing system software, though it is also used for writing applications. 
+
+How to reduce a final size of executable?
+
+Size of the final executable can be reduced using dynamic linking for libraries. 
+
+C is block structure language
+
+Each statement should be part of function Block.
+
+                ex-
+
+                                {
+
+                                                int a;
+
+                                                printf("Hi...sonu singh\\n");
+
+                                }
+
+Note:-If statement is out side of block then it won't execute during the execution. That is only for compiler consideration
+
+                ex-
+
+                                int a;
+
+                                main()
+
+                                                {}
+
+Advantage of block structure language.
+
+                Simplicity:-  It will look very simple and easy to understand the execution flow.
+
+                Reusability:-If we are using same piece of code in other place of program then better reuse that block using function call.
+
+                                                  Ex:
+
+                                                                void main()
+
+                                                                {
+
+                                                                                printf("1----%d\\n",sum(23,24));
+
+                                                                                printf("2----%d\\n",sum(34,56));
+
+                                                                               
+
+                                                                }
+
+                                                                int sum(int a,int b)
+
+                                                                {
+
+                                                                                return(a+b);
+
+                                                                }
+
+Easy to debug:-We can find error very easily, because it will redirect to function block..
+
+
+
+Identifier
+
+
+
+Variable:-
+
+It is an identifier used for holding the data.
+
+Syntex:- data_type var_name;
+
+Ex:	int roll;
+
+Note:-Size and range of variable depend on data type.
+
+Scope, life and memory section depend on storage class.
+
+Constant:-
+
+it is fixed value for compiler depending on data type memory will allocate and it will allocate in code section.
+
+Ex  string-"hello";
+    char 'A';
+
+Data type:
+
+Size of data type is processor dependentinteger------int-----4byte------%d
+
+Sort int---2byte----%hd        
+
+Unsigned int--4byte---%u
+
+Character char---1byte--%c
+
+Real------float--4byte---%f
+
+double-8byte---%lf
+
+long double-10/12byte...%llf
+
+User define data type:
+
+Array:-It is UDT..which is collection of same type of data.  
+
+Struct:-It is UDT..which is capable to store related field of same or diffrent data type.
+
+union:-same as structure but diffrent is, it will hold only one data at same time. 
+
+enum:-enumerated data type.
+
+Floating representation:
+
+floating point co-processor (IEEE754)
+float---sign(1) + exp(8 bit)  + significant(23 bit)
+double--  1     +    11       +     52
+1.*e+-y
+    for more detail---->vector notes
+
+input/output buit-in function
+
+getchar()--------------putchar()-------------------\\n will not flash it will still available in to input buffer register. 
+
+gets()-----------------puts()----------------------Convert '\\n' to '\\0' 
+
+scanf()----------------printf()---------------------same as getchar and putchar.   
+
+Note:-getchar and scanf both have same type of data entry process.   
+
+Note:-printf will return number of character(Bytes) written on output console..ret=printf("%d",123);....ret=3.   Note:-scanf will return number of 
+
+Questions
+
+What is the output of printf("%d")?
+
+When we write printf("%d",x); this means compiler will print the value of x. But as here, there is nothing after %d so compiler will show in output window garbage value. 
+
+When we use %d the compiler internally uses it to access the argument in the stack (argument stack). Ideally compiler determines the offset of the data variable depending on the format specification string. Now when we write printf("%d",a) then compiler first accesses the top most element in the argument stack of the printf which is %d and depending on the format string it calculated to offset to the actual data variable in the memory which is to be printed. Now when only %d will be present in the printf then compiler will calculate the correct offset(which will be the offset to access the integer variable) but as the actual data object is to be printed is not present at that memory location so it will print what ever will be the contents of that memory location.
+
+Some compilers check the format string and will generate an error without the proper number and type of arguments for things like printf(...) and scanf(...). 
+
+printf() Function- What is the difference between "printf(...)" and "sprintf(...)"?
+
+sprintf(...) writes data to the character array whereas printf(...) writes data to the standard output device. 
+
+   #include<math.h>
+   int main()
+   {
+       char str[80];
+
+sprintf(str, "Value of Pi = %f", M_PI);
+   puts(str);
+
+   return(0);
+
+}
+
+Operators
+
+Operator are symbol which is meaningful to compiler and it's operate on operant to give useful result.    Base on no of operand 1
+
+unary (&,*,++, --) 
+
+Binary (=,+,-)
+
+ternary (? :)
+
+Relational--  <, >, <=, >=, ==, !=   -----Single condition check---return type True/False.. 
+
+Logical----&&->AND6, ||->OR, !->NOT  -----for multiple condition---Return type True/Flase.  
+
+Bitwise----&, |, ^, <<, >>, ~  -----------Return Type is value but data is not modify.      
+
+Note:---Bitwise operator can't use with real data type.
+
+Bit Operation
+
+Test Bit-- 	(data>>bit)&1   Set Bit--- 	data|=(1<<bit)   Clear Bit- 	(data &=~(1<<bit))   compliment bit--data^=(1<<bit)
+
+   type conversion----->char->int->(sign->unsign)->float->double
+
+>>2's(x)=-(x)
+
+>>1's(x)=2's(x)-1
+
+>>if number is -ve--- -3<<4=-3*2^4
+
+>>-120>>3=-15
+
+>>-5>>5=-1
+
+Compound Assigmenta+=b;Increment/decrement;a= ++a + ++a + ++a---undefine because value will vary with compiler.
+
+Questions
+
+  Q> Which bit wise operator is suitable for turning off a particular bit in a number?
+	The bitwise AND operator,
+	ex:-(data &=~(1<<bit))
+  Q> Which bit wise operator is suitable for putting on a particular bit in a number?
+	The bitwise OR operator.
+	ex:-data|=(1<<bit)
+
+Control statement:
+
+Un conditional   
+
+return 
+
+break 
+
+continue 
+
+goto      
+
+Note:- you can use break only inside loop and switch case....it will send control to out of loop..       
+
+Note:- you can use continue only inside loop...it will bypass the other statment which is written after the continue...and execute the loop  ##  Control statement  if  if---else  switch----case  Notes:-
+
+Iterative/loop
+
+while
+
+for
+
+do----while
+
+Storage Class:
+
+it is keyword which tells compiler about variable. like memory, life and scope 
+
+Auto
+
+Life:- come to life when function call 
+
+memory:- stack 
+
+Scope:- Within the function,where it is define.
+
+initial value:-garbage
+
+register:- 
+
+Life:- come to life when function call 
+
+memory:- register(it is compiler choice either it will go to stack or register) 
+
+Scope:- Within the function, where it is define. 
+
+initial value:-garbage
+
+extern:-
+
+ Life:- start with process and end with process 
+
+memory:- data section 
+
+Scope:- within the program and out side the program(module)  initial value:-zero
+
+static:- Life:- start with process and end with process 
+
+memory:- data section  
+
+Scope:- within the program if it is declared as global and out side the program(module)  
+
+initial value:-zero 
+
+Note:- we can use static and extern for function also... if you want to  protect your function form outside module or program then use static keyword.... or else you want to share function to outside then use extern.
+
+Note:-**All global declaration are external declaration.
+
+Note:- Uninitialized data will go in to BSS
+
+Some example
+
+Static int v=34;main(){	auto int v=10;//no error}
+
+extern int v;//it will search definition out side of code and other source code or else out side of any functionmain(){	auto int v=10;//no error}
+
+extern int v;main(){	static int v=30;//no error}
+
+extern int v;//errorstatic int v;main(){}Note:-in same scope we can't use more than one storage class
+
+Best use of static variable    return static array from function means ..if u want to return multiple value from function.
+
+Pointer
+
+int * ptr-------------------------------------   1      1 modification are allowed in both  
+
+const int ptr--------------------------------   0      1
+
+ int * const ptr ( const ptr <-->const * ptr)--  1      0
+
+ const int *const ptr--------------------------   0      0
+
+Questions
+
+Q) What does static variable mean?  
+
+There are 3 main uses for the static. 
+
+1. If you declare within a function: It retains the value between function calls  
+
+2.If it is declared for a function name: By default function is extern..so it will be visible from other files if the function declaration is as static..it is invisible for the 	outer files   
+
+3. Static for global variables: By default we can use the global variables from outside files If it is static global..that variable is limited to with in the file       
+
+Q) What are the different storage classes in C?    
+
+Ans..C has three types of storage: automatic, static and allocated.   Variable having block scope and without static specifier have automatic storage duration.   Variables with block scope, and with static specifier have static scope. Global variables (i.e, file scope) with or without the the  static specifier also have static scope.   Memory obtained from calls to malloc(), alloc() or realloc() belongs to allocated storage class.     
+
+Q) When should the register modifier be used? Does it really help?    
+
+Ans.. The register modifier hints to the compiler that the variable will be heavily used and should be kept in the CPU’s registers, if possible,  so that it can be accessed faster. There are several restrictions on the use of the register modifier. First, the variable must be of a type that can be held in the CPU’s register. This usually means a single value of a size less than or equal to the size of an integer. Some machines have registers that can hold floating-point numbers as well.  Second, because the variable might not be stored in memory, its address cannot be taken with the unary & operator. An attempt to do so is flagged as an error by the compiler. Some additional rules affect how useful the register modifier is. Because the number of registers is limited, and because some registers can hold only certain types of data (such as pointers or floating-point numbers), the number and types of register modifiers that will actually have any effect are dependent on what machine the program will run on.  Any additional register modifiers are silently ignored by the compiler.  Also, in some cases, it might actually be slower to keep a variable in a register because that register then becomes unavailable for other purposes or because the variable isn’t used enough to justify the overhead of loading and storing it.  So when should the register modifier be used? The answer is never, with most modern compilers. Early C compilers did not keep any variables in registers unless directed to do so, and the register modifier was a valuable addition to the language. C compiler design has advanced to the point, however, where the compiler will usually make better decisions than the programmer about which variables should be stored in registers.  In fact, many compilers actually ignore the register modifier, which is perfectly legal, because it is only a hint and not a directive.
+
+ARRAY+STRING+POINTER
+
+collection of elements of same type in adjacent memory
+
+int m[4]
+
+access data by index
+
+looping for data access
+
+Note:-int a[]...error //it is userdefine data type, so compiler don't know the size
+
+Some points
+
+Name of array represent base address of array.
+
+a[i]<--->*(a+i)   //derefrence
+
+don't try to access beyond the size of array // size is 5 but u trying to access...a[5] it will give garbage value or some time 
+
+memory violation
+
+if u want to pass array to function then better to pass base address and size of array       main()       {       		int a[10]={13,90};       		sizeof(a)/sizeof(a[0]);       		print(a,n)       }       print(int *a, int n)       {   }
+
+%[^\n]s--->it will take any character except \n
+
+memmove is use in overlapping area...instead of strcpy and strncpy
+
+DMA---2d and 3d allocation
+
+array of pointer
+
+pointer to array
+
+array of pointer(not contiguous)int a;a=(int )malloc(sizeof(int));for(i=0;i<2;i++){	a[i]=(int)malloc(3sizeof(int));	for(j=0;j<3;j++)	{		a[i][j]=malloc(5*sizeof(int));	}}
+
+pointer to array(contiguous memory)
+
+char (*p)[10];
+p=calloc(5,10);//it will create 5 block of memory
+for(i=0;i<5;i++)
+{
+	gets(p[i]);
+}
+
+Note:-for 2d and 3d array please check vector notes(1 page before DMA)
+
+DMA
+
+
+Some Points
+
+On demand memory allocation(no shortage & no wastages)
+
+Run time memory allocation or variable sized
+
+if we are declered int a or int a[4]; then it is static or compile time memory allocation or fixed sized memory allocation
+
+In DMA we have to request to memory manager of OS by using malloc , calloc, realloc and free for releasing the resource
+
+memory leak--> for avoiding memory leak use free---
+
+danaling pointer-> if use are releasing the resource then better to assign with NULL pointer otherwise it will still point to previous data.
+
+realloc(0,6)-------it is similer to malloc(5)
+
+realloc(ptr,0)-----it is similer to free(ptr)
+
+in all cases..it return (void*)---OS don't know which type of data we are using
+
+why dyanling pointer problem not in static memory allocation + 
+
+Structure
+
+user define data type which is capable to store related field of different data type
+
+Some points
+
+ name wise access in structure
+
+dot (.) operator use in structure to access it 
+
+ex student.name
+
+ -> operator use to access member through pointer.
+
+definition of struct info for compiler about it's properties
+
+if you are not giving tag then you can't  create object of that structure within any function
+
+we can assign value of one structure into same structure variable only.ex--v1=v
+
+ call by value......print(v1)-------------------print(struct st v1).
+
+call by reference....print(&v1)................print(struct st *p).
+
+hole in structure:---->member allignment----> structure padding
+
+array is more  faster than structure:::in array all member present at equal distance
+
+nesting structure.
+
+self referential structure
+
+typedef:::::typedef int INT;//(exiting user define)
+
+typedef struct student		{			-----;			-----;		}ST;
+
+typedef char int ---> worng
+
+#define char int-----> right
+
+union: it can only hold 1 member data..  union A  {  	int a;  	char b;  	double g;
+
+}v;
+
+union A v={3,'A'}----> error u can initialized all member dada..
+
+enum:::enum E {a,b,c,d};-------------every enum variable is 4 byt
+
+ member are not declared
+
+Dynamic memory allocation limitation
+
+if you are deleting any recored then we have to move all recored in to forward direction
+
+if memory not available in contigeous form then DAM will fails...
+
+Note:- Both we can solve by link list
+
+link list is data structure in which node one node is link to other node....where node is record container.
+
+contiguous memory is not required..
+
+In link list should not use realloc best way to allocate memory is malloc & free function.
